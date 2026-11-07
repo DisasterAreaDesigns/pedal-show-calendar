@@ -49,14 +49,40 @@
   {
     "id": "portland-synth-pedal-expo-2027",
     "name": "Portland Synth and Pedal Expo",
-    "start": "2027-03-20",
-    "end": "2027-03-21",
+    "start": "2027-03-13",
+    "end": "2027-03-14",
     "city": "Portland",
     "region": "OR",
     "country": "US",
     "url": "https://delicious-audio.com/upcoming-synth-pedal-expos/",
     "tags": ["expo", "synths", "multi-day"],
     "notes": "Presented by Delicious Audio with Control Voltage and Hank's Music Exchange."
+  },
+  {
+    "id": "effector-market-okc-2026",
+    "name": "The Effector Market",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "venue": "Resonant Head, 400 SW 25th St",
+    "city": "Oklahoma City",
+    "region": "OK",
+    "country": "US",
+    "url": "https://www.resonanthead.com/",
+    "tags": ["meetup", "free"],
+    "notes": "11am-4pm."
+  },
+  {
+    "id": "windsor-browns-effector-market-2027",
+    "name": "Windsor Brown's Effector Market",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "venue": "Windsor Brown's, 211 W Center Street Promenade",
+    "city": "Anaheim",
+    "region": "CA",
+    "country": "US",
+    "url": "https://www.windsorbrowns.com/",
+    "tags": ["meetup", "free"],
+    "notes": "11am-5pm."
   },
   {
     "id": "wood-wire-volts-2027",
