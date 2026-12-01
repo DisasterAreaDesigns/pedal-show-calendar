@@ -96,7 +96,9 @@
     "region": "CA",
     "country": "US",
     "url": "https://woodwirevolts.com/",
-    "tags": ["expo", "guitars", "multi-day"]
+    "tags": ["expo", "guitars", "multi-day"],
+    "image": "images/wood-wire-volts-2027.webp",
+    "imageAlt": "Wood Wire Volts Small Builders Showcase, presented by Castedosa Guitars and Curtis Novak Classic Pickups"
   },
   {
     "id": "namm-stompbox-booth-2027",
