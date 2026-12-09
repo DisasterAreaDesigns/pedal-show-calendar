@@ -194,6 +194,19 @@
     "notes": "Presented by Delicious Audio with Hank's Music Exchange and Control Voltage. Silent show — demos through headphones."
   },
   {
+    "id": "effective-slam-2027",
+    "name": "Effective Slam 2027",
+    "start": "2027-04-17",
+    "end": "2027-04-17",
+    "venue": "Stone Brewing",
+    "city": "Richmond",
+    "region": "VA",
+    "country": "US",
+    "url": "https://www.effectiveslam.com/",
+    "tags": ["meetup", "free"],
+    "notes": "Hosted by Lantern Manufacturing. Venue and details carried over from 2026; to be confirmed."
+  },
+  {
     "id": "effective-slam-2026",
     "name": "Effective Slam 2026",
     "start": "2026-03-14",
