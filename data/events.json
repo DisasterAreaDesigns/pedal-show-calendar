@@ -84,7 +84,9 @@
     "country": "US",
     "url": "https://www.windsorbrowns.com/",
     "tags": ["meetup", "free"],
-    "notes": "11am-5pm."
+    "image": "images/windsor-browns-effector-market-2027.webp",
+    "imageAlt": "The Effector Market 2027 flyer from Windsor Brown's",
+    "notes": "11am-5pm. With Chase Bliss, Old Blood Noise Endeavors and Empress; makers include 29 Pedals, Alexander, Beetronics, Caroline, EAE, Meris, Poly Effects and Vongon, plus Baranik, Black Bobbin and Lockhorn guitars."
   },
   {
     "id": "wood-wire-volts-2027",
